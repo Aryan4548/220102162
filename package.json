@@ -1,0 +1,20 @@
+{
+  "name": "220102162",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Aryan4548/220102162.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Aryan4548/220102162/issues"
+  },
+  "homepage": "https://github.com/Aryan4548/220102162#readme",
+  "description": ""
+}
